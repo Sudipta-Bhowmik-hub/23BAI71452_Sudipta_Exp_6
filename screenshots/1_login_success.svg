@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450">
+  <rect width="100%" height="100%" fill="#1a202c"/>
+  <text x="50%" y="35%" fill="#fff" font-size="32" font-family="Arial" text-anchor="middle">Postman: Login Success</text>
+  <rect x="100" y="180" width="600" height="200" fill="#2d3748" rx="12"/>
+  <text x="120" y="230" fill="#68d391" font-size="20" font-family="Arial">Request:</text>
+  <text x="120" y="260" fill="#e2e8f0" font-size="16" font-family="Courier New">POST /login</text>
+  <text x="120" y="300" fill="#e2e8f0" font-size="16" font-family="Courier New">Content-Type: application/json</text>
+  <text x="120" y="340" fill="#e2e8f0" font-size="16" font-family="Courier New">{ "username": "admin", "password": "admin123" }</text>
+</svg>
